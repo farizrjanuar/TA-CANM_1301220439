@@ -1,0 +1,13 @@
+# Berkas data mentah UNSW-NB15 (berukuran besar, tidak diunggah ke GitHub)
+dataset/UNSW-NB15_1.csv
+dataset/UNSW-NB15_2.csv
+dataset/UNSW-NB15_3.csv
+dataset/UNSW-NB15_4.csv
+
+# Artefak Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Berkas sistem
+.DS_Store
